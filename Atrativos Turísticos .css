@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <title>Atrativos Turísticos - Sao Paulo</title>
+<h6>Atrativos Turisticos</h6>
+<body>
+<div>
+ <h2>Avenida Paulista</h2> 
+ <p>A Avenida Paulista é o coração cultural e 
+financeiro de São Paulo. Repleta de museus, 
+centros culturais e parques, ela fecha para 
+carros aos domingos, virando um grande boulevard a céu aberto</p>
+ <img src="av-paulista-sao-paulo-sp.png" class="w3-round-small" style="width:30%"> 
+
+<br>
+
+ <h2>Beco do Batmam</h2>
+ <p> O Beco do Batman, localizado no 
+boêmio bairro da Vila Madalena, 
+é uma famosa galeria de arte urbana a céu aberto. 
+As vielas estreitas concentram murais e grafites que 
+mudam constantemente.</p>
+ <img src="beco-batman-sao-paulo-sp.png" class="w3-round-small" style="width:30%"> 
+</div>
+<b>
+
+<div>
+<h2>Catedral da Sé</h2>
+<p>É o principal templo católico da cidade. 
+Localizada no coração do centro histórico, 
+destaca-se por sua arquitetura gótica e é uma 
+das maiores igrejas do mundo, com capacidade 
+para 8 mil pessoas e torres de 92 metros de altura.</p>
+<img src="catedral-da-se-sp.png" class="w3-round-small" style="width:30%"> 
+<b>
+<div>
+<h2>Liberdade</h2>
+<p>O bairro da Liberdade , famoso por abrigar a maior comunidade japonesa fora do Japão [Bairro da Liberdade está entre os 
+25 melhores destinos em São Paulo. 
+Combina cultura oriental e história afro-brasileira. 
+Suas principais atrações incluem gastronomia autêntica, templos e o famoso portal vermelho (Torii)</p>
+<img src="liberdade-sao-paulo-sp.png" class="w3-round-small" style="width:30%">
+<b>
+<h2>Mercado Municipal</h2>
+<p>O Mercado Municipal de São Paulo, carinhosamente 
+conhecido pelos paulistanos como Mercadão, é um dos pontos 
+turísticos e gastronômicos mais icônicos da capital paulista. 
+Localizado no centro histórico da cidade, ele 
+une arquitetura imponente, história e uma 
+variedade gigantesca de sabores.</p>
+<img src="mercado-municipal-sao-paulo-sp.png" class="w3-round-small" style="width:30%">
+<b>
+</div>
+<h2>Paque Ibirapuera</h2>
+O Parque Ibirapuera é o coração verde e cultural da metrópole. Inaugurado em 1954 em celebração ao quarto centenário da cidade, 
+o "Ibira" (como é carinhosamente chamado) é um 
+dos parques urbanos mais visitados da América Latina e 
+já foi eleito pelo jornal britânico 
+The Guardian como um dos melhores do planeta.
+<img src="parque-ibirapuera-sao-paulo-sp.png" class="w3-round-small" style="width:30%">
+<b>
+</div>
+<h2>Teatro Municipal</h2>
+<p>O Teatro Municipal de São Paulo 
+é o ápice da elegância e da 
+história cultural da cidade. 
+Localizado na Praça Ramos de Azevedo, no centro da capital, ele é uma das casas de ópera mais importantes do
+Brasil e um dos maiores cartões-postais paulistanos.</p>
+<img src="teatro-municipal-sao-paulo-sp.png" class="w3-round-small" style="width:30%">
+
+</body>
+</html>
